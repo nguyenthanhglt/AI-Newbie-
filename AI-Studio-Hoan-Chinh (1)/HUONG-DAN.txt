@@ -1,0 +1,19 @@
+AI Studio — Học AI từ con số 0
+
+Xem trên máy
+Giải nén toàn bộ ZIP vào một thư mục rồi mở index.html bằng trình duyệt.
+
+Đưa lên hosting
+Chọn hosting hỗ trợ website tĩnh. Tải các tệp đã giải nén vào thư mục phục vụ web sao cho index.html nằm ngay ở cấp đầu tiên. Giữ nguyên tên và vị trí tương đối giữa các tệp. Mở tên miền để kiểm tra trang chủ, bài học và nút tải bộ 50 câu lệnh. Dùng HTTPS để hỗ trợ sao chép nhanh.
+
+Chỉnh sửa
+data.js chứa danh mục công cụ, bài viết nền tảng và thư viện prompt. Khi sửa bộ prompt, cập nhật cả 50-cau-lenh-AI.txt để bản tải về khớp nội dung trên trang.
+portal.js điều khiển các trang, tìm kiếm và tương tác. portal.css định dạng giao diện. khoa-hoc.html chứa 12 bài học kỹ thuật. de-cuong.html là đề cương gốc.
+
+Tiến độ học được lưu theo trình duyệt và địa chỉ trang. Mục tài liệu cho tải trực tiếp bộ 50 câu lệnh. Nếu muốn nhận đăng ký email, hãy kết nối biểu mẫu bản tin của bạn trong phần cuối trang.
+
+
+Phiên bản kết hợp hoàn chỉnh (AI Studio + Tự động hóa & MCP)
+- Đã tích hợp thêm chuyên mục "Tự động hóa & MCP" trên thanh menu và trang chủ (gồm 4 tab: Viết Prompt nâng cao, Skill & MCP, 3 tác vụ Gmail/Sheet/Drive, Checklist 6 bước Make.com & bảng quy đổi Node n8n).
+- Đã bổ sung 5 câu lệnh mẫu thực chiến Tự động hóa/Agent/MCP vào cả trang Thư viện Prompt lẫn file 50-cau-lenh-AI.txt.
+- Cách đưa lên GitHub Pages miễn phí: Tạo repository Public trên github.com -> chọn uploading an existing file -> kéo thả toàn bộ các file bên trong thư mục này (đảm bảo index.html nằm ngoài cùng) -> Commit changes -> vào Settings > Pages > chọn Branch: main > Save.
