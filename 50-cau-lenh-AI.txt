@@ -1,0 +1,75 @@
+AI Studio — 50 câu lệnh AI dùng mỗi ngày
+Thay phần trong ngoặc vuông bằng dữ liệu của bạn.
+
+Viết & giao tiếp
+1. Từ [thông báo], viết lời mời hai câu, giữ đúng ngày, giờ và nơi gặp.
+2. Biên tập [bản nháp] thành email lịch sự cho [người nhận]. Giữ nguyên số liệu.
+3. Viết lại [đoạn khó hiểu] cho người đọc lần đầu. Giải thích mỗi thuật ngữ bằng một ví dụ.
+4. Đề xuất ba tiêu đề dưới 10 từ cho [bài viết], ghi rõ trọng tâm của từng tiêu đề.
+5. Đối chiếu [hai bản nháp]. Liệt kê các dữ kiện thay đổi để tôi quyết định giữ bản nào.
+6. Chuyển [ghi chú rời] thành đoạn giới thiệu 80 từ, hỏi lại nếu thiếu đối tượng đọc.
+7. Đóng vai người đọc mới. Nêu ba câu hỏi còn bỏ ngỏ trong [bản hướng dẫn].
+8. Rút [đoạn văn] xuống một nửa độ dài, giữ nguyên mọi ngày và điều kiện.
+9. Chỉnh [tin nhắn] thành hai phiên bản: thân thiện cho bạn học và trang trọng cho giáo viên.
+10. Dịch [lời mời] sang [ngôn ngữ]. Trả bảng hai cột để tôi đối chiếu từng câu.
+
+Học tập
+11. Dạy tôi [khái niệm] bằng ví dụ đời thường, sau đó hỏi một câu và chờ tôi trả lời.
+12. Từ [chương sách], viết năm câu hỏi ôn tập. Đặt đáp án ở phần cuối.
+13. Tóm tắt [tài liệu] trong ba ý, trích một câu làm bằng chứng cho mỗi ý.
+14. Lập lịch ôn [chủ đề] trong 7 ngày, mỗi ngày 15 phút và có một bài tự kiểm.
+15. Tôi học tiếng Anh trình độ [mức]. Đóng vai nhân viên quán cà phê, mỗi lượt hỏi một câu và chờ tôi.
+16. Tạo sáu thẻ nhớ từ [ghi chú]. Mặt trước là câu hỏi, mặt sau có đáp án dưới 20 từ.
+17. Phân tích lỗi trong [bài giải]. Chỉ gợi ý bước tiếp theo để tôi tự sửa.
+18. So sánh [A] và [B] bằng ba tiêu chí, thêm một trường hợp dễ nhầm.
+19. Từ [bản chép lời], tìm bốn từ mới và viết một câu ví dụ đơn giản cho mỗi từ.
+20. Dựa trên [bài làm] và [tiêu chí], chỉ một điểm tốt và một việc tôi nên sửa trước.
+
+Văn phòng
+21. Từ [ghi chú họp], lập bảng việc, người phụ trách và thời hạn. Điền “chưa rõ” khi thiếu.
+22. Tạo dàn ý 5 slide từ [báo cáo]. Mỗi slide có một thông điệp và một bằng chứng.
+23. Soạn email nhắc [đầu việc] với hạn [ngày], giọng lịch sự và một lời đề nghị phản hồi.
+24. Dựa trên [tên cột Excel], gợi ý công thức tính [đại lượng]. Minh họa trên một hàng mẫu.
+25. Nhóm [danh sách việc] theo hạn đã nêu. Tách các việc thiếu thời hạn để tôi bổ sung.
+26. Chuyển [quy trình] thành danh sách kiểm, mỗi dòng bắt đầu bằng động từ.
+27. Từ [bảng số liệu], viết ba nhận xét có kèm số liệu gốc. Đánh dấu điều chưa đủ cơ sở.
+28. Đọc [lịch họp] và chỉ ra các khoảng trùng. Đề xuất hai cách điều chỉnh.
+29. Viết phần mở đầu 45 giây cho [bài thuyết trình] trước [đối tượng].
+30. Từ [bản cập nhật tuần], lập báo cáo gồm đã xong, đang làm và cần hỗ trợ.
+
+Kinh doanh & bán hàng
+31. Viết bài bán hàng dưới 70 từ từ [phiếu sản phẩm]. Chỉ dùng lợi ích có căn cứ.
+32. Từ [quy định đổi trả], soạn ba câu trả lời ngắn cho khách lần đầu mua.
+33. Viết tin nhắn hỏi lại khi khách thiếu [thông tin]. Chỉ hỏi chi tiết cần cho đơn.
+34. Đề xuất năm câu hỏi khách có thể hỏi về [sản phẩm]. Đánh dấu câu thiếu dữ kiện.
+35. Chuyển [thông số] thành bảng tính năng và lợi ích, ghi rõ giả định cần xác nhận.
+36. Từ [nội dung khuyến mãi], viết thông báo có đủ thời gian và điều kiện áp dụng.
+37. Soạn lời cảm ơn cho khách đã mua [sản phẩm], kèm một câu hỏi về trải nghiệm.
+38. Phân nhóm [phản hồi đã ẩn danh] theo vấn đề. Trích ý thật, tránh tạo đánh giá mới.
+39. Lập kế hoạch ba bài giới thiệu [sản phẩm] trong tuần, mỗi bài một góc nhìn.
+40. Kiểm tra [bài quảng cáo] so với [phiếu dữ kiện]. Liệt kê từng lời hứa chưa được chứng minh.
+
+Sáng tạo & tự động hóa
+41. Viết kịch bản video 20 giây về [chủ đề], chia cột thời gian, hình ảnh và lời thoại.
+42. Từ [ý tưởng], viết prompt tạo ảnh dọc, mô tả chủ thể, ánh sáng và khoảng trống đặt chữ.
+43. Chia [lời thoại] thành phụ đề ngắn, mỗi dòng tối đa tám từ và giữ đúng nghĩa.
+44. Đề xuất ba bố cục poster cho [sự kiện]. Ghi vị trí tiêu đề, ảnh và thời gian.
+45. Viết lời đọc 30 giây cho [clip], đánh dấu vị trí ngắt hơi.
+46. Vẽ quy trình bằng chữ từ [biểu mẫu] tới [bảng tính], chỉ ra dữ liệu vào và ra từng bước.
+47. Từ [các trường biểu mẫu], lập bảng ánh xạ sang [tên cột đích]. Đánh dấu trường thiếu.
+48. Đề xuất ba ca thử cho [quy trình]: dữ liệu đủ, thiếu một trường và gửi trùng.
+49. Viết mô tả trang web cho [nhóm người dùng], gồm mục tiêu, ba khối nội dung và hành động chính.
+50. Từ [bài đăng], tạo một phiên bản video và một phiên bản slide. Giữ nguyên thông tin nguồn.
+
+============================================================
+PHẦN MỞ RỘNG: TỰ ĐỘNG HÓA, AI AGENT & MCP (5 MẪU THỰC CHIẾN)
+============================================================
+51. Bạn là trợ lý chăm sóc khách hàng chuyên nghiệp, giọng văn thân thiện và ngắn gọn (dưới 120 từ). Hãy viết nội dung email gửi cho khách hàng có tên [Ten] dựa trên ghi chú nhu cầu: [Ghi_Chu]. Chỉ xuất phần thân bài, không viết dòng Tiêu đề.
+
+52. SYSTEM PROMPT: Bạn là trợ lý báo giá của [Tên thương hiệu]. Luật cố định: (1) Chỉ dùng giá từ bảng dữ liệu được cấp, tuyệt đối không tự bịa số liệu; (2) Nếu thiếu thông tin, hỏi lại tối đa 2 câu ngắn; (3) Luôn kết thúc bằng một đề nghị hỗ trợ tiếp.
+
+53. Phân loại [Nội dung email khách hàng] vào đúng 1 trong 4 nhóm: Hỏi giá, Báo lỗi, Yêu cầu gia hạn, Spam. Trả về đúng định dạng JSON gồm 3 khóa: category, urgency (cao/trung bình/thấp), summary (tóm tắt dưới 20 từ).
+
+54. Từ [Dữ liệu đơn hàng thô], trích xuất thành JSON gồm: customer_name, email, service, amount, due_date (định dạng YYYY-MM-DD). Nếu thiếu trường nào hãy để giá trị null để luồng Make/n8n dễ kiểm tra.
+
+55. Đề xuất quy tắc đặt tên file chuẩn cho thư mục Google Drive theo mẫu YYYY-MM-DD_[LoaiTaiLieu]_[TenKhach].[ext] dựa trên [Mô tả tệp đính kèm], đồng thời gợi ý tên thư mục con phù hợp.
